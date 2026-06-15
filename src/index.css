@@ -1,0 +1,202 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&display=swap');
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-primary: #14b8a6; /* teal-500 */
+  --color-primary-hover: #0d9488; /* teal-600 */
+  
+  --color-dark-bg: #09090b; /* zinc-950 */
+  --color-dark-surface: #18181b; /* zinc-900 */
+  --color-dark-border: #27272a; /* zinc-800 */
+  
+  --color-light-bg: #f8fafc; /* slate-50 */
+  --color-light-surface: #ffffff; /* white */
+  --color-light-border: #e2e8f0; /* slate-200 */
+}
+
+.font-manrope {
+  font-family: 'Manrope', ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  @apply antialiased tracking-normal text-slate-800 bg-[#f8fafc] dark:bg-[#09090b] dark:text-zinc-200 transition-colors duration-300 font-sans;
+}
+
+/* Glassmorphism utilities */
+.glass-panel {
+  @apply bg-white/80 dark:bg-[#18181b]/80 backdrop-blur-xl border border-slate-200 dark:border-zinc-800 shadow-sm transition-colors;
+}
+
+.glass-card {
+  @apply bg-white dark:bg-[#18181b] border border-slate-200 dark:border-zinc-800 shadow-sm hover:shadow-md dark:hover:shadow-lg dark:hover:shadow-black/50 transition-all duration-300;
+}
+
+/* Subtle grid pattern */
+.grid-bg {
+  background-size: 32px 32px;
+  background-image: 
+    linear-gradient(to right, rgba(0, 0, 0, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.04) 1px, transparent 1px);
+}
+
+.dark .grid-bg {
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-300 dark:bg-zinc-700 rounded-full border-2 border-solid border-transparent bg-clip-padding;
+}
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-slate-400 dark:bg-zinc-600;
+}
+
+/* Animation utilities */
+.fade-in {
+  animation: fadeIn 0.5s ease-out forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Certifications CSS */
+.cert-card {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  padding: 16px;
+  border: 1px solid theme('colors.slate.200');
+  border-radius: 16px;
+  background: theme('colors.white');
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+.dark .cert-card {
+  border: 1px solid theme('colors.zinc.800');
+  background: theme('colors.zinc.900');
+}
+.cert-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  border-color: theme('colors.teal.500');
+}
+.dark .cert-card:hover {
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+}
+
+.cert-image-wrapper {
+  position: relative;
+  width: 140px;
+  min-width: 140px;
+  height: 96px;
+  border-radius: 8px;
+  overflow: hidden;
+  background: theme('colors.slate.100');
+  border: 1px solid theme('colors.slate.200');
+}
+.dark .cert-image-wrapper {
+  background: theme('colors.zinc.800');
+  border: 1px solid theme('colors.zinc.700');
+}
+
+.cert-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+.cert-card:hover .cert-image {
+  transform: scale(1.05);
+}
+
+.cert-image-fallback {
+  display: none;
+  width: 100%;
+  height: 100%;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  color: theme('colors.slate.500');
+  font-weight: 600;
+  text-transform: uppercase;
+  text-align: center;
+  padding: 12px;
+}
+.dark .cert-image-fallback {
+  color: theme('colors.zinc.500');
+}
+
+.cert-content {
+  flex: 1;
+}
+
+.cert-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  background: theme('colors.teal.50');
+  color: theme('colors.teal.600');
+  font-weight: 700;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+.dark .cert-number {
+  background: rgba(20, 184, 166, 0.1);
+  color: theme('colors.teal.500');
+}
+
+.cert-button {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 14px;
+  border-radius: 8px;
+  text-decoration: none;
+  background: theme('colors.slate.900');
+  color: theme('colors.white');
+  font-size: 12px;
+  font-weight: 600;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+.cert-button:hover {
+  background: theme('colors.slate.800');
+  transform: translateY(-1px);
+}
+.dark .cert-button {
+  background: theme('colors.white');
+  color: theme('colors.slate.900');
+}
+.dark .cert-button:hover {
+  background: theme('colors.zinc.200');
+}
+
+@media (max-width: 768px) {
+  .cert-card {
+    flex-direction: column;
+  }
+  .cert-image-wrapper {
+    width: 100%;
+    min-width: 100%;
+    height: 180px;
+  }
+}
+
