@@ -47,7 +47,7 @@ export const Sidebar = () => {
     <>
       {/* Mobile Top Header (Visible on mobile only) */}
       <div className="md:hidden glass-panel fixed top-0 left-0 right-0 h-16 z-40 flex items-center justify-between px-4">
-        <div className="flex items-center gap-2 font-manrope font-extrabold text-sm tracking-[0.25em] uppercase text-slate-900 dark:text-white">
+        <div className="flex items-center gap-2 font-montserrat font-bold text-sm tracking-widest uppercase text-slate-900 dark:text-white">
           Haidar Allam
         </div>
         <button 
@@ -72,7 +72,7 @@ export const Sidebar = () => {
       >
         {/* Header / Logo */}
         <div className="h-20 flex items-center shrink-0 w-full relative overflow-hidden">
-          <div className={`absolute left-5 font-manrope font-extrabold text-xl tracking-[0.2em] text-slate-800 dark:text-zinc-100 whitespace-nowrap transition-all duration-300 ${isSidebarExpanded ? 'opacity-100' : 'opacity-0'}`}>
+          <div className={`absolute left-5 font-montserrat font-bold text-xl tracking-wider text-slate-800 dark:text-zinc-100 whitespace-nowrap transition-all duration-300 ${isSidebarExpanded ? 'opacity-100' : 'opacity-0'}`}>
             Haidar Allam
           </div>
 
