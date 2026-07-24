@@ -1,5 +1,5 @@
 import { useEffect } from "react";
-import { User, LayoutGrid, ServerCog, Folders, Briefcase, Award, Languages, Moon, Sun, PanelLeftClose, PanelLeft, Menu, X, PieChart } from "lucide-react";
+import { User, LayoutGrid, ServerCog, Folders, Briefcase, Award, Languages, Moon, Sun, PanelLeftClose, PanelLeft, Menu, X, PieChart, Info } from "lucide-react";
 import { useAppContext } from "../context";
 import { getTranslation } from "../translations";
 
@@ -23,6 +23,7 @@ export const Sidebar = () => {
 
   const navItems = [
     { id: "hero", label: t.nav.hero, icon: <User size={18} /> },
+    { id: "about", label: t.nav.about, icon: <Info size={18} /> },
     { id: "competencies", label: t.nav.competencies, icon: <LayoutGrid size={18} /> },
     { id: "mega", label: t.nav.mega, icon: <ServerCog size={18} /> },
     { id: "reporting", label: t.nav.reporting, icon: <PieChart size={18} /> },
@@ -47,7 +48,7 @@ export const Sidebar = () => {
     <>
       {/* Mobile Top Header (Visible on mobile only) */}
       <div className="md:hidden glass-panel fixed top-0 left-0 right-0 h-16 z-40 flex items-center justify-between px-4">
-        <div className="flex items-center gap-2 font-montserrat font-bold text-sm tracking-widest uppercase text-slate-900 dark:text-white">
+        <div className="flex items-center gap-2 font-montserrat font-bold text-sm tracking-wider uppercase text-slate-900 dark:text-white">
           Haidar Allam
         </div>
         <button 
@@ -72,7 +73,7 @@ export const Sidebar = () => {
       >
         {/* Header / Logo */}
         <div className="h-20 flex items-center shrink-0 w-full relative overflow-hidden">
-          <div className={`absolute left-5 font-montserrat font-bold text-xl tracking-wider text-slate-800 dark:text-zinc-100 whitespace-nowrap transition-all duration-300 ${isSidebarExpanded ? 'opacity-100' : 'opacity-0'}`}>
+          <div className={`absolute left-5 font-montserrat font-bold text-xl tracking-wide text-slate-800 dark:text-zinc-100 whitespace-nowrap transition-all duration-300 ${isSidebarExpanded ? 'opacity-100' : 'opacity-0'}`}>
             Haidar Allam
           </div>
 

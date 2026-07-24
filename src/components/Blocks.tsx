@@ -16,7 +16,7 @@ export const KPIBox: React.FC<{ value: string, label: string }> = ({ value, labe
 
 export const SectionHeader: React.FC<{ id: string, children: ReactNode }> = ({ id, children }) => (
   <div id={id} className="pt-20 pb-6 mb-2 border-b border-slate-200 dark:border-zinc-800 scroll-mt-20">
-    <h2 className="text-xs font-bold uppercase tracking-[0.2em] text-slate-400 dark:text-zinc-500 flex items-center">
+    <h2 className="text-[16px] font-bold uppercase tracking-[0.2em] text-slate-400 dark:text-zinc-500 flex items-center">
       {children}
     </h2>
   </div>

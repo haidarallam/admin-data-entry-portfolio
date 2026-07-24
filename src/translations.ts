@@ -4,6 +4,7 @@ export const t = {
   id: {
     nav: {
       hero: "Profil Profesional",
+      about: "Tentang Saya",
       competencies: "Kompetensi Utama",
       mega: "Featured Project",
       reporting: "Reporting Dashboard",
@@ -12,27 +13,33 @@ export const t = {
       education: "Pendidikan & Sertifikasi",
     },
     hero: {
-      title: "Spesialis Administrasi & Pelaporan Operasional",
-      subtitle: "Membangun sistem pelaporan operasional terstruktur, alur kerja dokumen, dan dashboard berbasis Excel untuk administrasi yang akurat dan siap audit.",
+      title: "Operations Administration & Documentation Specialist",
+      subtitle: "Building structured administrative systems, operational reporting, document control, and Excel-based workflow solutions that improve accuracy, compliance, and operational efficiency across administration, warehouse, and business support functions.",
       kpis: [
-        { value: "100+", label: "Data Mingguan Terkelola" },
-        { value: "98%", label: "Akurasi Data Entry" },
-        { value: "30%", label: "Pencarian Arsip Lebih Cepat" },
-        { value: "Excel", label: "Reporting & Validasi" }
+        { value: "100+", label: "Weekly Operational Records Managed" },
+        { value: "98%", label: "Documentation & Data Accuracy" },
+        { value: "30%", label: "Faster Document Retrieval" },
+        { value: "Advanced Excel", label: "Reporting & Process Automation" }
       ],
       contactBtn: "Hubungi Saya"
     },
+    about: {
+      title: "About Me",
+      p1: "I am an Operations Administration professional with more than two years of experience supporting documentation management, operational reporting, inventory administration, and cross-functional coordination. Throughout my experience, I have developed structured administrative workflows that improve reporting accuracy, document traceability, and operational efficiency while maintaining compliance with organizational procedures.",
+      p2: "My expertise lies in transforming manual administrative processes into organized, Excel-driven systems that support reporting, document control, inventory records, and operational monitoring. I believe that well-structured information is the foundation of efficient business operations.",
+      p3: "Alongside my administrative experience, I continue expanding my analytical capabilities in Microsoft Excel, SQL, Power BI, and Python to bridge operational excellence with data-driven decision making and continuous process improvement."
+    },
     mega: {
-      title: "Sistem Administrasi Operasional Terpadu",
-      role: "Portofolio Administrasi Operasional",
-      desc: "Sebuah sistem administrasi dan pelaporan terintegrasi untuk mendukung operasional divisi pelestarian penyu. Solusi ini memusatkan pemantauan data, pengarsipan dokumen, rekonsiliasi kas kecil (petty cash), dan pelacakan absensi menjadi satu ekosistem yang terstruktur dan andal untuk keperluan peninjauan dan audit rutin.",
+      title: "Integrated Excel-Based Operations Administration System",
+      role: "Featured Operational Administration Project",
+      desc: "Developed a comprehensive Microsoft Excel administration system to centralize operational reporting, document management, inventory records, petty cash tracking, attendance monitoring, and archive control into a single structured workflow. The system improves operational visibility, strengthens documentation consistency, and supports audit-ready administrative processes through standardized reporting and validation.",
       kpis: [
-        { value: "4,287", label: "Data Masukan" },
-        { value: "42", label: "Titik Pantau" },
-        { value: "30+", label: "Transaksi Kas" },
-        { value: "300+", label: "Rekam Kehadiran" },
-        { value: "20+", label: "Arsip Dokumen" },
-        { value: "98%", label: "Tingkat Akurasi" }
+        { value: "4,287", label: "Data Inputs Processed" },
+        { value: "42", label: "Monitoring Indicators" },
+        { value: "30+", label: "Financial Transactions Managed" },
+        { value: "300+", label: "Attendance Records" },
+        { value: "20+", label: "Archived Document Categories" },
+        { value: "98%", label: "Documentation Accuracy" }
       ],
       workflowLabel: "Alur Kerja Inti",
       workflow: "Penerimaan Data → Validasi Pengecekan Silang → Dokumentasi File → Pelaporan Ringkas → Pemantauan Kinerja",
@@ -48,9 +55,9 @@ export const t = {
       tools: ["Microsoft Excel", "Pivot Tables", "VLOOKUP", "SUMIF", "COUNTIFS", "Data Validation", "Document Control", "Operational Reporting"]
     },
     reporting: {
-      title: "Kapabilitas Pelaporan & Visualisasi",
+      title: "Operational Performance Dashboard",
       subtitle: "Portofolio kapabilitas visualisasi data, menunjukkan kemampuan mentransformasi catatan terstruktur menjadi ringkasan interaktif untuk keperluan pelaporan dan pemantauan.",
-      intro: "Selain merancang alur kerja administrasi berorientasi data yang terstruktur, saya juga menggunakan perangkat visualisasi pelaporan untuk merangkum informasi kunci ke dalam dashboard yang mudah diakses untuk mendukung proses analisis dan pemantauan evaluasi kinerja.",
+      intro: "Beyond structured administration workflows, I design reporting dashboards that transform operational records into meaningful business insights. By combining Microsoft Excel and Looker Studio, I create interactive dashboards that support performance monitoring, reporting efficiency, and data-driven operational decision making.",
       dashboardName: "Customer Analytics & Risk Monitoring Dashboard",
       dashboardDesc: "Merancang antarmuka dashboard interaktif melalui Looker Studio untuk menata tampilan demografi data analitik pelanggan, pola pendapatan bulanan, kategori anggaran pengeluaran, serta profil indikator risiko. Inisiatif ini mendemonstrasikan keahlian lanjutan saya dalam mengkonversi data terorganisir menjadi sajian interpretasi visual praktis dalam lingkungan kerja.",
       tags: ["Looker Studio", "Visualisasi Data", "Pemantauan KPI", "Dashboard Interaktif", "Desain Pelaporan"],
@@ -65,9 +72,9 @@ export const t = {
     projects_title: "Ringkasan Proyek Tervalidasi",
     projects: [
       {
-        title: "Operational Data Entry & Reporting",
+        title: "Operational Data Reporting",
         category: "Data Entry & Reporting",
-        summary: "Sistem pendataan operasional yang merekap lebih dari 4.200 titik data dengan akurasi tinggi.",
+        summary: "Designed an Excel-based operational reporting system capable of processing over 4,200 structured data records while improving reporting consistency and supporting routine operational monitoring.",
         problem: "Alur pencatatan manual rentan terhadap inkonsistensi data, menyulitkan pelaporan bulanan kepada pemangku kepentingan.",
         workflow: "Pengumpulan Data Lapangan → Validasi Data Entry → Agregasi Pivot Table → Pelaporan Dashboard",
         impact: "Mencapai 98% akurasi pelaporan dan mencegah duplikasi entri pencatatan.",
@@ -78,9 +85,9 @@ export const t = {
         fallback: "📊"
       },
       {
-        title: "Petty Cash & Financial Administration",
+        title: "Financial Administration Dashboard",
         category: "Administrasi Keuangan",
-        summary: "Mencatat transaksi keuangan menggunakan fungsi logis Excel (SUMIF) untuk mencegah selisih kas.",
+        summary: "Developed an automated petty cash administration system using logical Excel formulas to monitor expenses, categorize transactions, and improve financial reporting accuracy.",
         problem: "Pencatatan kas yang terpencar menyulitkan kontrol anggaran dan sering menyebabkan penundaan rekonsiliasi bulanan.",
         workflow: "Input Nota → Kategorisasi Biaya → Formula SUMIF → Dashboard Pivot Visual",
         impact: "Memberikan visibilitas langsung terhadap arus kas operasional dan mempercepat proses tutup buku.",
@@ -91,9 +98,9 @@ export const t = {
         fallback: "💰"
       },
       {
-        title: "HR & Attendance Record Tracking",
+        title: "Attendance Management System",
         category: "Administrasi SDM",
-        summary: "Sistem automasi absen bulanan untuk memproses 300+ rekor kehadiran menggunakan relasi VLOOKUP dan COUNTIFS.",
+        summary: "Created a structured attendance management system capable of maintaining more than 300 employee attendance records with automated calculations and monthly reporting summaries.",
         problem: "Perhitungan manual memakan waktu lama dan meningkatkan risiko salah hitung metrik evaluasi kehadiran.",
         workflow: "Pengumpulan Rekap Kehadiran → Master Tabel Relawan → Relasi VLOOKUP/COUNTIFS → Kalkulasi Retensi",
         impact: "Melacak tingkat kehadiran dengan akurat, menghemat 5 jam kerja administrasi per minggu.",
@@ -104,9 +111,9 @@ export const t = {
         fallback: "👥"
       },
       {
-        title: "Document Control & SOP Archiving",
+        title: "Document Control System",
         category: "Manajemen Dokumen",
-        summary: "Mengklasifikasikan dokumen dari berbagai divisi ke dalam sistem arsip terindeks lokasi.",
+        summary: "Built a document classification and archive management system that organizes physical and digital records using standardized indexing to improve retrieval efficiency and audit readiness.",
         problem: "Waktu pencarian memanjang saat proses audit karena dokumen fisik dan digital belum disinkronisasi.",
         workflow: "Penerimaan Dokumen → Penomoran ID Dokumen → Indexing Lokasi Ordner/Drive → Master Pencarian Registry",
         impact: "Mempercepat waktu pencarian arsip hingga 30% dan menjaga integritas persiapan audit rutin.",
@@ -115,73 +122,91 @@ export const t = {
         insight: "Sinkronisasi taksonomi antara arsip digital cloud dengan tata letak ordner rak fisik adalah kunci keberhasilan audit.",
         image: "/portfolio/arsip.png",
         fallback: "🗂️"
+      },
+      {
+        title: "Inventory & Warehouse Monitoring",
+        category: "Warehouse Administration",
+        summary: "Designed a structured inventory documentation workflow supporting stock recording, inventory traceability, and warehouse administration through standardized Microsoft Excel templates.",
+        problem: "Manual stock recording led to inconsistencies and poor traceability.",
+        workflow: "Stock Input → Validation → Excel Logging → Reporting",
+        impact: "Improved inventory traceability and accountability.",
+        deliverables: ["Inventory Tracking Template", "Stock Movement Report"],
+        tools: ["Microsoft Excel", "VLOOKUP", "Inventory Management", "Logistics Support"],
+        insight: "Standardizing input structures for warehouse items significantly cuts down the time spent reconciling physical vs. digital counts.",
+        image: "/portfolio/warehouse.png",
+        fallback: "📦"
       }
     ],
     experience_title: "Pengalaman Profesional",
     experiences: [
       {
         company: "Turtle Conservation and Education Center",
-        role: "Operational & Administrative Support",
-        period: "09/2024 – 08/2025",
+        role: "Operational & Administrative Officer",
+        period: "Sep 2024 – Aug 2025",
         location: "Bali",
         points: [
-          "Mengelola 100+ input operasional mingguan dengan akurasi 98% melalui sistem data entry presisi dan validasi cross-check.",
-          "Menurunkan risiko error laporan dengan cara mengontrol ketat kualitas informasi entri data entry rutin harian.",
-          "Menyusun report operasional bulanan beserta rekap data menggunakan Microsoft Excel (Pivot, VLOOKUP) untuk supervisor.",
-          "Mengkategorikan 200+ dokumen fisik dan format digital, memotong waktu administrasi pencarian arsip hingga 30%."
+          "Managed more than 100 weekly operational records while maintaining 98% documentation accuracy using Microsoft Excel and Google Workspace.",
+          "Organized and maintained over 200 physical and digital documents, improving retrieval efficiency by 30% through structured filing and indexing.",
+          "Prepared weekly and monthly operational reports that supported management evaluation, performance monitoring, and routine decision-making.",
+          "Coordinated documentation updates with internal departments and external stakeholders to maintain complete and compliant administrative records.",
+          "Improved reporting quality by reducing documentation errors by 20% through standardized validation and quality control procedures."
         ]
       },
       {
         company: "Turtle Conservation and Education Center",
         role: "Conservation Research Assistant",
-        period: "05/2023 – 08/2023",
+        period: "May 2023 – Aug 2023",
         location: "Bali",
         points: [
-          "Memproses set data lapangan harian serta melakukan validasi untuk menjamin konsistensi catatan riset harian.",
-          "Menyusun database terstruktur untuk diubah menjadi tabel analitis yang siap dikonsumsi di rapat evaluasi supervisor.",
-          "Mendukung urusan notulensi tim, manajemen pengorganisasian jadwal kerja lapangan secara dokumentatif."
+          "Processed and validated more than 50 field records per day while ensuring reporting accuracy and documentation consistency.",
+          "Maintained complete, traceable research documentation to support project accountability and future data reference.",
+          "Assisted operational coordination between field teams and supervisors to ensure timely reporting and documentation completion."
         ]
       },
       {
-        company: "Himpunan Mahasiswa Universitas Padjadjaran",
-        role: "Administrative & Coordination Support",
-        period: "01/2021 – 12/2021",
+        company: "Student Association — Universitas Padjadjaran",
+        role: "Administrative & Coordination Officer",
+        period: "Jan 2021 – Dec 2021",
         location: "Universitas Padjadjaran",
         points: [
-          "Menginventarisasi manajemen persuratan sekretariatan dan melancarkan arus operasional agenda mahasiswa.",
-          "Melakukan pengarsipan matriks program divisi, notulensi koordinasi acara, dan mengkonfirmasi pelacakan tugas divisi.",
-          "Memastikan kelengkapan berkas SOP untuk laporan akhir kegiatan tetap sistematis dalam index filing yang rapi."
+          "Managed more than 100 organizational records using Microsoft Excel and Google Drive to establish centralized documentation.",
+          "Prepared activity reports, meeting minutes, and administrative documentation supporting organizational operations.",
+          "Coordinated scheduling and communication across multiple divisions to ensure smooth execution of organizational activities.",
+          "Maintained structured administrative records that improved documentation accessibility and workflow consistency."
         ]
       }
     ],
     competencies_title: "Kompetensi Inti",
     competencies: [
-      { name: "Administrasi & Data Entry", sub: "Input Kriteria Cepat, Validasi Data" },
-      { name: "Advanced Microsoft Excel", sub: "VLOOKUP, Pivot Tables, Macro" },
-      { name: "Document Management Control", sub: "Filing Registri, Indexing SOP" },
-      { name: "Operational Data Reporting", sub: "Rekap Dashboard, Data Insight" },
-      { name: "Admin Keuangan & HR Support", sub: "Petty Cash Reconcile, Absensi" }
+      { name: "Administration & Data Entry", sub: "Fast, accurate data processing, validation, and administrative support." },
+      { name: "Advanced Microsoft Excel", sub: "Pivot Tables, VLOOKUP/XLOOKUP, SUMIFS, COUNTIFS, Data Validation, Reporting." },
+      { name: "Document Control & Records Management", sub: "Digital & physical filing, indexing, document lifecycle, audit readiness." },
+      { name: "Operations Reporting", sub: "Operational reports, KPI monitoring, SOP compliance, executive summaries." },
+      { name: "Warehouse & Inventory Administration", sub: "Inventory documentation, stock records, procurement support, logistics documentation, ERP/SAP familiarity." }
     ],
     certifications_title: "Pendidikan Tinggi & Sertifikasi",
     education: {
-      degree: "Sarjana Perikanan",
+      degree: "Bachelor's Degree in Fisheries Science",
       univ: "Universitas Padjadjaran",
-      year: "Lulus 2025"
+      year: "Graduated 2025",
+      coursework: ["Statistics", "Data Analysis", "Research Methodology", "Geographic Information Systems (GIS)", "Environmental Management"]
     },
     certifications: [
       { 
-        name: "Microsoft Excel Advanced (Formulas, VLOOKUP, Pivot Tables)", 
+        name: "Microsoft Excel Advanced", 
         issuer: "MySkill", 
         year: "2026",
         image: "/certificates/excel-advanced.png",
-        pdf: "/certificates/excel-advanced.pdf"
+        pdf: "/certificates/excel-advanced.pdf",
+        skills: ["Advanced Formulas", "Pivot Tables", "VLOOKUP/XLOOKUP", "Data Validation", "Dashboard Reporting", "Process Automation"]
       },
       { 
-        name: "Data Analyst Program (Data Cleaning, Visualization, Reporting)", 
+        name: "Data Analyst Program", 
         issuer: "MySkill", 
         year: "2025",
         image: "/certificates/data-analyst-program.png",
-        pdf: "/certificates/data-analyst-program.pdf"
+        pdf: "/certificates/data-analyst-program.pdf",
+        skills: ["Data Cleaning", "SQL Fundamentals", "Data Visualization", "Business Reporting", "Dashboard Development", "Analytical Thinking"]
       }
     ],
     cta: {
@@ -205,6 +230,7 @@ export const t = {
   en: {
     nav: {
       hero: "Professional Profile",
+      about: "About Me",
       competencies: "Core Competencies",
       mega: "Featured Project",
       reporting: "Reporting Dashboard",
@@ -213,27 +239,33 @@ export const t = {
       education: "Education & Certifications",
     },
     hero: {
-      title: "Administration & Operations Reporting Specialist",
-      subtitle: "Building structured reporting systems, document workflows, and Excel-based operational dashboards for accurate, audit-ready administration.",
+      title: "Operations Administration & Documentation Specialist",
+      subtitle: "Building structured administrative systems, operational reporting, document control, and Excel-based workflow solutions that improve accuracy, compliance, and operational efficiency across administration, warehouse, and business support functions.",
       kpis: [
-        { value: "100+", label: "Weekly Records Managed" },
-        { value: "98%", label: "Data Entry Accuracy" },
-        { value: "30%", label: "Faster Retrieval Time" },
-        { value: "Excel", label: "Reporting & Validation" }
+        { value: "100+", label: "Weekly Operational Records Managed" },
+        { value: "98%", label: "Documentation & Data Accuracy" },
+        { value: "30%", label: "Faster Document Retrieval" },
+        { value: "Advanced Excel", label: "Reporting & Process Automation" }
       ],
       contactBtn: "Contact Me"
     },
+    about: {
+      title: "About Me",
+      p1: "I am an Operations Administration professional with more than two years of experience supporting documentation management, operational reporting, inventory administration, and cross-functional coordination. Throughout my experience, I have developed structured administrative workflows that improve reporting accuracy, document traceability, and operational efficiency while maintaining compliance with organizational procedures.",
+      p2: "My expertise lies in transforming manual administrative processes into organized, Excel-driven systems that support reporting, document control, inventory records, and operational monitoring. I believe that well-structured information is the foundation of efficient business operations.",
+      p3: "Alongside my administrative experience, I continue expanding my analytical capabilities in Microsoft Excel, SQL, Power BI, and Python to bridge operational excellence with data-driven decision making and continuous process improvement."
+    },
     mega: {
-      title: "Integrated Operational Administration System",
+      title: "Integrated Excel-Based Operations Administration System",
       role: "Featured Operational Administration Project",
-      desc: "An integrated administration and reporting system designed to support sea turtle conservation operations. This solution centralizes field data monitoring, document archiving, petty cash reconciliation, and staff attendance tracking into a cohesive, highly structured ecosystem ready for routine audits.",
+      desc: "Developed a comprehensive Microsoft Excel administration system to centralize operational reporting, document management, inventory records, petty cash tracking, attendance monitoring, and archive control into a single structured workflow. The system improves operational visibility, strengthens documentation consistency, and supports audit-ready administrative processes through standardized reporting and validation.",
       kpis: [
-        { value: "4,287", label: "Data Inputs" },
-        { value: "42", label: "Monitoring Points" },
-        { value: "30+", label: "Cash Transactions" },
+        { value: "4,287", label: "Data Inputs Processed" },
+        { value: "42", label: "Monitoring Indicators" },
+        { value: "30+", label: "Financial Transactions Managed" },
         { value: "300+", label: "Attendance Records" },
-        { value: "20+", label: "Archived Documents" },
-        { value: "98%", label: "Target Accuracy" }
+        { value: "20+", label: "Archived Document Categories" },
+        { value: "98%", label: "Documentation Accuracy" }
       ],
       workflowLabel: "Core Workflow",
       workflow: "Data Intake → Cross-Check Validation → Documentation → Summary Reporting → Performance Monitoring",
@@ -249,9 +281,9 @@ export const t = {
       tools: ["Microsoft Excel", "Pivot Tables", "VLOOKUP", "SUMIF", "COUNTIFS", "Data Validation", "Document Control", "Operational Reporting"]
     },
     reporting: {
-      title: "Reporting & Visualization Capability",
+      title: "Operational Performance Dashboard",
       subtitle: "A supporting data visualization capability, demonstrating the ability to transform structured records into interactive summaries for reporting and monitoring.",
-      intro: "In addition to building structured, data-driven administrative workflows, I also utilize reporting visualization tools to summarize key operational information into accessible dashboards, supporting evaluation analysis and performance monitoring.",
+      intro: "Beyond structured administration workflows, I design reporting dashboards that transform operational records into meaningful business insights. By combining Microsoft Excel and Looker Studio, I create interactive dashboards that support performance monitoring, reporting efficiency, and data-driven operational decision making.",
       dashboardName: "Customer Analytics & Risk Monitoring Dashboard",
       dashboardDesc: "Designed an interactive Looker Studio dashboard interface to structure customer demographic analytics, revenue patterns, expense categories, and risk indicator profiles. This initiative demonstrates my capacity to transform organized records into practical visual interpretations within a professional environment.",
       tags: ["Looker Studio", "Data Visualization", "KPI Monitoring", "Interactive Dashboard", "Reporting Design"],
@@ -266,9 +298,9 @@ export const t = {
     projects_title: "Validated Project Portfolio",
     projects: [
       {
-        title: "Operational Data Entry & Reporting",
+        title: "Operational Data Reporting",
         category: "Data Entry & Reporting",
-        summary: "An operational data recording system capturing over 4,200 unified data points with high accuracy.",
+        summary: "Designed an Excel-based operational reporting system capable of processing over 4,200 structured data records while improving reporting consistency and supporting routine operational monitoring.",
         problem: "Manual recording workflows increased the risk of data inconsistency, causing delays in report deliveries to stakeholders.",
         workflow: "Raw Data Collection → Data Entry Validation → Pivot Table Aggregation → Dashboard Reporting",
         impact: "Achieved a 98% reporting accuracy rate and successfully eliminated duplicate record entries.",
@@ -279,9 +311,9 @@ export const t = {
         fallback: "📊"
       },
       {
-        title: "Petty Cash & Financial Administration",
+        title: "Financial Administration Dashboard",
         category: "Financial Administration",
-        summary: "Streamlined operational cash flow tracking by implementing logical formulas to prevent accounting discrepancies.",
+        summary: "Developed an automated petty cash administration system using logical Excel formulas to monitor expenses, categorize transactions, and improve financial reporting accuracy.",
         problem: "Decentralized cash recording without automation led to poor budget visibility and delayed the monthly financial closing process.",
         workflow: "Receipt Input → Expense Categorization → Automated Calculation System → Integrated Dashboard",
         impact: "Provided instant visibility into cash flow balances and accelerated the verification process for field operational funds.",
@@ -292,9 +324,9 @@ export const t = {
         fallback: "💰"
       },
       {
-        title: "HR & Attendance Record Tracking",
+        title: "Attendance Management System",
         category: "HR Administration",
-        summary: "An automated monthly attendance tracking system capable of processing 300+ personnel records efficiently.",
+        summary: "Created a structured attendance management system capable of maintaining more than 300 employee attendance records with automated calculations and monthly reporting summaries.",
         problem: "Manual attendance calculations consumed administrative hours and increased the likelihood of payroll or evaluation errors.",
         workflow: "Roster Data Collection → Master Personnel Mapping → Formula Calculation → Attendance Metric Analysis",
         impact: "Accurately monitored personnel attendance rates while saving approximately 5 hours of manual administrative work weekly.",
@@ -305,9 +337,9 @@ export const t = {
         fallback: "👥"
       },
       {
-        title: "Document Control & SOP Archiving",
+        title: "Document Control System",
         category: "Document Management",
-        summary: "A classification system to organize cross-sector licensing documents and structure physical archive locations.",
+        summary: "Built a document classification and archive management system that organizes physical and digital records using standardized indexing to improve retrieval efficiency and audit readiness.",
         problem: "Retrieval times during routine audits were excessively long because physical and digital records lacked a unified structural taxonomy.",
         workflow: "Document Reception → Standard ID Tagging → Rack/Drive Location Assignment → Master Index Query",
         impact: "Accelerated document retrieval speed by 30% and significantly simplified the preparation process for comprehensive audits.",
@@ -316,73 +348,91 @@ export const t = {
         insight: "Synchronizing the digital taxonomic structure on cloud storage directly with physical rack placements is critical for seamless audits.",
         image: "/portfolio/arsip.png",
         fallback: "🗂️"
+      },
+      {
+        title: "Inventory & Warehouse Monitoring",
+        category: "Warehouse Administration",
+        summary: "Designed a structured inventory documentation workflow supporting stock recording, inventory traceability, and warehouse administration through standardized Microsoft Excel templates.",
+        problem: "Manual stock recording led to inconsistencies and poor traceability.",
+        workflow: "Stock Input → Validation → Excel Logging → Reporting",
+        impact: "Improved inventory traceability and accountability.",
+        deliverables: ["Inventory Tracking Template", "Stock Movement Report"],
+        tools: ["Microsoft Excel", "VLOOKUP", "Inventory Management", "Logistics Support"],
+        insight: "Standardizing input structures for warehouse items significantly cuts down the time spent reconciling physical vs. digital counts.",
+        image: "/portfolio/warehouse.png",
+        fallback: "📦"
       }
     ],
     experience_title: "Professional Experience",
     experiences: [
       {
         company: "Turtle Conservation and Education Center",
-        role: "Operational & Administrative Support",
-        period: "09/2024 – 08/2025",
+        role: "Operational & Administrative Officer",
+        period: "Sep 2024 – Aug 2025",
         location: "Bali",
         points: [
-          "Managed 100+ weekly operational data entries with 98% accuracy through rigorous data entry and cross-check validation systems.",
-          "Reduced reporting potential errors by up to 20% by tightly controlling daily information quality.",
-          "Prepared operational monthly reports and executive summaries using Microsoft Excel (Pivot, VLOOKUP) for internal performance evaluation.",
-          "Categorized and archived 200+ physical and digital documents (SOPs, permit letters), accelerating file retrieval speeds by 30%."
+          "Managed more than 100 weekly operational records while maintaining 98% documentation accuracy using Microsoft Excel and Google Workspace.",
+          "Organized and maintained over 200 physical and digital documents, improving retrieval efficiency by 30% through structured filing and indexing.",
+          "Prepared weekly and monthly operational reports that supported management evaluation, performance monitoring, and routine decision-making.",
+          "Coordinated documentation updates with internal departments and external stakeholders to maintain complete and compliant administrative records.",
+          "Improved reporting quality by reducing documentation errors by 20% through standardized validation and quality control procedures."
         ]
       },
       {
         company: "Turtle Conservation and Education Center",
         role: "Conservation Research Assistant",
-        period: "05/2023 – 08/2023",
+        period: "May 2023 – Aug 2023",
         location: "Bali",
         points: [
-          "Processed 50+ daily field data entries, applying consistency checks to guarantee research information integrity.",
-          "Compiled structured datasets and analytical summaries to satisfy supervisor reporting requirements.",
-          "Supported cross-team coordination and administrative documentation compliance per technical procedures."
+          "Processed and validated more than 50 field records per day while ensuring reporting accuracy and documentation consistency.",
+          "Maintained complete, traceable research documentation to support project accountability and future data reference.",
+          "Assisted operational coordination between field teams and supervisors to ensure timely reporting and documentation completion."
         ]
       },
       {
-        company: "Student Association, Universitas Padjadjaran",
-        role: "Administrative & Coordination Support",
-        period: "01/2021 – 12/2021",
+        company: "Student Association — Universitas Padjadjaran",
+        role: "Administrative & Coordination Officer",
+        period: "Jan 2021 – Dec 2021",
         location: "Universitas Padjadjaran",
         points: [
-          "Managed and inventoried 100+ organizational documents to sustain seamless student operational activities.",
-          "Generated activity reports, meeting minutes, and facilitated continuous inter-division information distribution.",
-          "Ensured the on-time delivery of administrative tasks, procedural filings, and progress tracking."
+          "Managed more than 100 organizational records using Microsoft Excel and Google Drive to establish centralized documentation.",
+          "Prepared activity reports, meeting minutes, and administrative documentation supporting organizational operations.",
+          "Coordinated scheduling and communication across multiple divisions to ensure smooth execution of organizational activities.",
+          "Maintained structured administrative records that improved documentation accessibility and workflow consistency."
         ]
       }
     ],
     competencies_title: "Core Competencies",
     competencies: [
-      { name: "Administration & Data Entry", sub: "Fast Input, Cross-check Validation" },
-      { name: "Advanced Microsoft Excel", sub: "VLOOKUP, Pivot Tables, SUMIFS" },
-      { name: "Document Management", sub: "Digital/Physical Filing, Indexing" },
-      { name: "Operational Reporting", sub: "Monthly Synopsis, SOP Compliance" },
-      { name: "HR & Financial Admin", sub: "Petty Cash, Attendance Tracking" }
+      { name: "Administration & Data Entry", sub: "Fast, accurate data processing, validation, and administrative support." },
+      { name: "Advanced Microsoft Excel", sub: "Pivot Tables, VLOOKUP/XLOOKUP, SUMIFS, COUNTIFS, Data Validation, Reporting." },
+      { name: "Document Control & Records Management", sub: "Digital & physical filing, indexing, document lifecycle, audit readiness." },
+      { name: "Operations Reporting", sub: "Operational reports, KPI monitoring, SOP compliance, executive summaries." },
+      { name: "Warehouse & Inventory Administration", sub: "Inventory documentation, stock records, procurement support, logistics documentation, ERP/SAP familiarity." }
     ],
     certifications_title: "Education & Certifications",
     education: {
-      degree: "Bachelor's in Fisheries",
+      degree: "Bachelor's Degree in Fisheries Science",
       univ: "Universitas Padjadjaran",
-      year: "Graduated 2025"
+      year: "Graduated 2025",
+      coursework: ["Statistics", "Data Analysis", "Research Methodology", "Geographic Information Systems (GIS)", "Environmental Management"]
     },
     certifications: [
       { 
-        name: "Microsoft Excel Advanced (Formulas, VLOOKUP, Pivot Tables)", 
+        name: "Microsoft Excel Advanced", 
         issuer: "MySkill", 
         year: "2026",
         image: "/certificates/excel-advanced.png",
-        pdf: "/certificates/excel-advanced.pdf"
+        pdf: "/certificates/excel-advanced.pdf",
+        skills: ["Advanced Formulas", "Pivot Tables", "VLOOKUP/XLOOKUP", "Data Validation", "Dashboard Reporting", "Process Automation"]
       },
       { 
-        name: "Data Analyst Program (Data Cleaning, Visualization, Reporting)", 
+        name: "Data Analyst Program", 
         issuer: "MySkill", 
         year: "2025",
         image: "/certificates/data-analyst-program.png",
-        pdf: "/certificates/data-analyst-program.pdf"
+        pdf: "/certificates/data-analyst-program.pdf",
+        skills: ["Data Cleaning", "SQL Fundamentals", "Data Visualization", "Business Reporting", "Dashboard Development", "Analytical Thinking"]
       }
     ],
     cta: {

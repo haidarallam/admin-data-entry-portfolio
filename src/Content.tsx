@@ -49,6 +49,7 @@ interface Certification {
   year: string;
   image?: string;
   pdf?: string;
+  skills?: string[];
 }
 
 // Typed image error handler — hides the broken img and shows next sibling fallback
@@ -96,6 +97,7 @@ export const Content = () => {
   useEffect(() => {
     const sections = [
       "hero",
+      "about",
       "competencies",
       "mega",
       "reporting",
@@ -129,7 +131,7 @@ export const Content = () => {
 
         {/* ── HERO / PROFESSIONAL SNAPSHOT ── */}
         <div id="hero" className="pt-6 pb-16 scroll-mt-20">
-          <Badge className="mb-8 inline-flex bg-teal-50 dark:bg-teal-900/30 text-teal-600 dark:text-teal-400 border-teal-200 dark:border-teal-800">
+          <Badge className="mb-8 inline-flex bg-teal-50 dark:bg-teal-900/30 text-teal-600 dark:text-teal-400 border-teal-200 dark:border-teal-800 !text-[16px]">
             {t.nav.hero}
           </Badge>
 
@@ -167,6 +169,20 @@ export const Content = () => {
               <KPIBox key={i} value={kpi.value} label={kpi.label} />
             ))}
           </div>
+        </div>
+
+        {/* ── ABOUT ME ── */}
+        <SectionHeader id="about">{t.about.title}</SectionHeader>
+        <div className="glass-panel p-6 md:p-8 rounded-xl mb-16 space-y-4">
+          <p className="text-slate-600 dark:text-zinc-400 leading-relaxed text-sm md:text-base font-medium">
+            {t.about.p1}
+          </p>
+          <p className="text-slate-600 dark:text-zinc-400 leading-relaxed text-sm md:text-base font-medium">
+            {t.about.p2}
+          </p>
+          <p className="text-slate-600 dark:text-zinc-400 leading-relaxed text-sm md:text-base font-medium">
+            {t.about.p3}
+          </p>
         </div>
 
         {/* ── CORE COMPETENCIES ── */}
@@ -500,7 +516,19 @@ export const Content = () => {
             <p className="text-sm text-slate-600 dark:text-zinc-400 mb-2">
               {t.education.univ}
             </p>
-            <Badge>{t.education.year}</Badge>
+            <Badge className="mb-4">{t.education.year}</Badge>
+            {t.education.coursework && (
+              <div className="mt-2 w-full text-center">
+                <div className="text-[10px] font-bold uppercase tracking-widest text-slate-500 mb-3 border-b border-slate-100 dark:border-zinc-800 pb-2">
+                  Relevant Coursework
+                </div>
+                <div className="flex flex-wrap gap-1.5 justify-center">
+                  {t.education.coursework.map((cw: string, i: number) => (
+                    <span key={i} className="text-[10px] px-2 py-1 bg-slate-100 dark:bg-zinc-800 text-slate-600 dark:text-zinc-300 rounded border border-slate-200 dark:border-zinc-700">{cw}</span>
+                  ))}
+                </div>
+              </div>
+            )}
           </div>
 
           {/* Certifications List */}
@@ -548,6 +576,16 @@ export const Content = () => {
                     <p className="text-slate-500 dark:text-zinc-400 text-xs mb-3 font-medium">
                       {cert.issuer} • {cert.year}
                     </p>
+
+                    {cert.skills && (
+                      <div className="mb-4 flex flex-wrap gap-1.5">
+                        {cert.skills.map((skill: string, j: number) => (
+                          <span key={j} className="text-[10px] px-2 py-1 bg-slate-100 dark:bg-zinc-800 text-slate-600 dark:text-zinc-300 rounded border border-slate-200 dark:border-zinc-700">
+                            {skill}
+                          </span>
+                        ))}
+                      </div>
+                    )}
 
                     {cert.pdf && (
                       <a
